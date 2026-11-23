@@ -123,6 +123,9 @@ class Writer:
         self.p.stdin.close()
         self.p.wait()
         dur = self.n / FPS
+        if music_start is None:   # silent (FB/IG reels: the music bed is YouTube-only)
+            os.replace(self.out_silent, self.out)
+            return dur
         subprocess.run([FF, "-hide_banner", "-loglevel", "error", "-y", "-i", self.out_silent, "-ss", str(music_start),
                         "-i", MUSIC, "-filter_complex",
                         f"[1:a]atrim=0:{dur},asetpts=N/SR/TB,volume=0.7,afade=t=in:st=0:d=0.6,afade=t=out:st={max(dur - 2.5, 0)}:d=2.5[a]",
@@ -301,7 +304,7 @@ def short(spec, out):
         k = ease(t / 0.25)
         wr.add(Image.blend(black, c, k) if k < 1 else c)
     play_end(wr, end_card(app, slug, (W, H), spec["end_line"], spec["store"], spec.get("end", "icon")), 2.6)
-    return wr.close(spec.get("music_start", 0))
+    return wr.close(None if spec.get("silent") else spec.get("music_start", 0))
 
 
 # ---------------------------------------------------------------- explainers

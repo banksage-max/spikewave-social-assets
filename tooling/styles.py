@@ -437,14 +437,33 @@ def carousel(s, app):
     d = ImageDraw.Draw(P)
     caps(d, (72, 96), app["name"], font("cond", 34), app["accent"])
     text_block(d, (72, 150), s["headline"], font("black", 96), (244, 244, 248), W - 160, lh=1.06)
-    text_block(d, (72, H - 260), s.get("sub", "Swipe to see how →"), font("semi", 36), (190, 194, 206), W - 144)
+    text_block(d, (72, H - 300 if s.get("cover") else H - 260), s.get("sub", "Swipe to see how →"), font("semi", 36),
+               (190, 194, 206), 520 if s.get("cover") else W - 144)
     ly = H - 190
     d.line([(W - 200, ly), (W * n - 520, ly)], fill=app["accent"], width=4)
-    h = 760; w = int(1080 * h / 2340)
-    for i, (path, label) in enumerate(steps):
+    h = s.get("phone_h", 760); w = int(1080 * h / 2340)
+    if s.get("cover"):  # optional hero phone on the cover slide, cropped by the slide edge
+        ch = 1000
+        phone(P, shot(s["cover"]), W - int(1080 * ch / 2340) + 40, 420, ch, tilt=8)
+    for i, step in enumerate(steps):
+        path, label = step[0], step[1]
+        opt = step[2] if len(step) > 2 else {}
         cx = W * (i + 1) + W // 2
-        x = cx - w // 2 - (180 if i == 0 else 0)
-        phone(P, shot(path), x, 270, h, tilt=-6 if i == 0 else 0)
+        x = cx - w // 2 - (180 if i == 0 and not opt.get("straight") else 0)
+        py = 250 if h > 760 else 270
+        if opt.get("callout"):  # enlarged crop of the real screen, floated over the phone
+            x -= 150
+        phone(P, shot(path), x, py, h, tilt=-6 if i == 0 and not opt.get("straight") else 0)
+        if opt.get("callout"):
+            cw = 600
+            cr = shot(path, tuple(opt["callout"]))
+            ch2 = int(cr.height * cw / cr.width)
+            card = rounded(cr.resize((cw, ch2), Image.LANCZOS).convert("RGBA"), 28)
+            bx, by = min(cx - 40, W * (i + 2) - 48 - cw), py + int(h * opt.get("callout_y", 0.38))
+            shadow(P, (bx, by, bx + cw, by + ch2), 28)
+            P.alpha_composite(card, (bx, by))
+            ImageDraw.Draw(P).rounded_rectangle([bx, by, bx + cw - 1, by + ch2 - 1], radius=28,
+                                                outline=app["accent"], width=4)
         d.ellipse([cx - 28, ly - 28, cx + 28, ly + 28], fill=app["accent"])
         d.text((cx, ly), str(i + 1), font=font("bold", 30), fill=app["ink"], anchor="mm")
         text_block(d, (W * (i + 1) + 72, 110), label, font("bold", 60), (244, 244, 248), W - 144, align="center")

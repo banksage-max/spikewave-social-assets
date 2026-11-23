@@ -1,0 +1,42 @@
+[
+ {
+  "kind": "short",
+  "name": "honestkm-reel-rental-limit",
+  "app": "honest_km",
+  "clip": "clips-outbox/honest-km/honest-km-03-km-limit.mp4",
+  "start": 0,
+  "dur": 10.1,
+  "kicker": "Honest Km",
+  "cap1": "Driving a rental?",
+  "cap2": "See how much of the km allowance you've used.",
+  "cap2_at": 4.0,
+  "end_line": "Your km logbook, done for you.",
+  "store": "On Google Play",
+  "intro": "stat",
+  "stat": "457 of 1,000 km",
+  "stat_sub": "used on a rental, so far",
+  "end": "type",
+  "silent": true
+ },
+ {
+  "kind": "short",
+  "name": "honestkm-reel-logbook",
+  "app": "honest_km",
+  "clip": "clips-outbox/honest-km/honest-km-02-logbook.mp4",
+  "start": 0,
+  "dur": 14,
+  "kicker": "Honest Km",
+  "cap1": "Every trip, by day.",
+  "cap2": "Marked business or personal, so your logbook keeps itself.",
+  "cap2_at": 5.5,
+  "end_line": "Your km logbook, done for you.",
+  "store": "On Google Play",
+  "intro": "zoom",
+  "focus": [
+   0.3,
+   0.27
+  ],
+  "end": "icon",
+  "silent": true
+ }
+]

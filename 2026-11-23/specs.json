@@ -1,0 +1,15 @@
+[
+ {"style": "carousel", "app": "honest_km", "out": "2026-11-23/honestkm-carousel.png",
+  "cta": "On Google Play",
+  "headline": "Your km logbook, done for you.",
+  "sub": "Swipe to see how it works →",
+  "cover": "source-screenshots/honest-km/light-01-dashboard.png",
+  "phone_h": 880,
+  "steps": [
+   ["source-screenshots/honest-km/light-04-trips.png", "Trips log in the background", {"straight": true}],
+   ["source-screenshots/honest-km/light-02-trip-route.png", "Every trip, with its route"],
+   ["source-screenshots/honest-km/light-05-vehicles.png", "Know your rental km", {"callout": [60, 215, 1260, 590], "callout_y": 0.30}],
+   ["source-screenshots/honest-km/light-03-trip-receipts.png", "Receipts kept with the trip", {"callout": [60, 2200, 1260, 2760], "callout_y": 0.42}],
+   ["source-screenshots/honest-km/light-07-export.png", "Export your logbook"]
+  ]}
+]
