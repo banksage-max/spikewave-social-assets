@@ -1,0 +1,74 @@
+[
+ {
+  "style": "detail_callouts",
+  "app": "leave_by",
+  "out": "2026-11-26/leaveby-how-its-worked-out.png",
+  "cta": "Google Play and App Store",
+  "headline": "See how 48 minutes is worked out.",
+  "shot": "source-screenshots/leave-by/dark-02-event-detail-breakdown.png",
+  "crop": [
+   30,
+   905,
+   1050,
+   1650
+  ],
+  "callouts": [
+   [
+    116,
+    "Travel time, 33 min"
+   ],
+   [
+    308,
+    "Base buffer, 10 min"
+   ],
+   [
+    499,
+    "Destination, 5 min"
+   ],
+   [
+    665,
+    "Total lead time, 48 min"
+   ]
+  ]
+ },
+ {
+  "style": "detail_callouts",
+  "app": "which_box",
+  "tone": "dark",
+  "out": "2026-11-26/kistly-item-detail.png",
+  "cta": "Pre-register on Google Play",
+  "headline": "Every item knows where it lives.",
+  "shot": "source-screenshots/which-box/dark-06-item-detail.png",
+  "crop": [
+   30,
+   940,
+   1050,
+   1578
+  ],
+  "callouts": [
+   [
+    77,
+    "Its place, with a Move button"
+   ],
+   [
+    493,
+    "Serial number"
+   ],
+   [
+    594,
+    "Make and model"
+   ]
+  ]
+ },
+ {
+  "style": "bold_block",
+  "app": "honest_km",
+  "out": "2026-11-26/honestkm-stays-on-phone.png",
+  "cta": "On Google Play",
+  "headline": "Your trips stay on this phone.",
+  "sub": "Background tracking is one switch in Settings. Off stops all location use.",
+  "shot": "source-screenshots/honest-km/light-09-settings-privacy.png",
+  "phone_h": 1300,
+  "tilt": 6
+ }
+]
