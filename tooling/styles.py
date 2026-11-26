@@ -79,7 +79,7 @@ def shadow(canvas, box, r, blur=36, alpha=150, off=(0, 24)):
     canvas.alpha_composite(s.filter(ImageFilter.GaussianBlur(blur)))
 
 
-def device(im, h, bezel=14, r=58):
+def device(im, h, bezel=14, r=58, island=False):
     """Phone body: metal rim, black bezel, side buttons, punch-hole camera, faint screen glare."""
     w = int(im.width * h / im.height)
     bw, bh, ox = w + 2 * bezel, h + 2 * bezel, 8
@@ -95,7 +95,11 @@ def device(im, h, bezel=14, r=58):
     scr = rounded(im.resize((w, h), Image.LANCZOS), max(r - bezel, 8))
     L.alpha_composite(scr, (ox + bezel, bezel))
     cx, cy, cr = ox + bezel + w // 2, bezel + int(26 * k), max(int(10 * k), 4)
-    d.ellipse([cx - cr, cy - cr, cx + cr, cy + cr], fill=(4, 4, 6, 255), outline=(30, 32, 38, 255))
+    if island:  # pill-shaped camera cut-out (iPhone posts)
+        iw, ih = int(w * 0.24), max(int(30 * k), 12)
+        d.rounded_rectangle([cx - iw // 2, cy - ih // 2, cx + iw // 2, cy + ih // 2], radius=ih // 2, fill=(4, 4, 6, 255))
+    else:
+        d.ellipse([cx - cr, cy - cr, cx + cr, cy + cr], fill=(4, 4, 6, 255), outline=(30, 32, 38, 255))
     glare = Image.new("L", (w, h), 0)
     gd = ImageDraw.Draw(glare)
     for i in range(0, w + h, 4):
@@ -119,9 +123,9 @@ def place(canvas, layer, x, y, tilt=0):
     canvas.alpha_composite(layer, (x, y))
 
 
-def phone(canvas, im, x, y, h, bezel=14, r=58, bezel_col=None, shade=True, tilt=0):
+def phone(canvas, im, x, y, h, bezel=14, r=58, bezel_col=None, shade=True, tilt=0, island=False):
     """Screen top-left at (x, y), screen height h, in a realistic device; returns the device box."""
-    L, sx, sy = device(im, h, bezel, r)
+    L, sx, sy = device(im, h, bezel, r, island)
     place(canvas, L, x - sx, y - sy, tilt)
     return (x - sx, y - sy, x - sx + L.width, y - sy + L.height)
 
@@ -231,7 +235,7 @@ def editorial_light(s, app):
     d.line([(72, 118), (W - 72, 118)], fill=(200, 192, 180), width=2)
     y = text_block(d, (72, 150), s["headline"], font("serif", 84), INK, W - 144, lh=1.1)
     text_block(d, (72, y + 14), s.get("sub", ""), font("serif_reg", 34), MUTED, W - 260, lh=1.35)
-    phone(c, shot(s["shot"]), 330, max(y + 150, 640), 980, bezel_col=(30, 30, 34))
+    phone(c, shot(s["shot"]), 330, s.get("phone_y", max(y + 150, 640)), 980, bezel_col=(30, 30, 34), island=s.get("island", False))
     c.alpha_composite(Image.new("RGBA", (W, 110), CREAM + (255,)), (0, H - 110))
     footer(c, app, INK, MUTED, y=H - 96)
     return c
