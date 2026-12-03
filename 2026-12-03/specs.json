@@ -1,0 +1,43 @@
+[
+ {
+  "style": "editorial_light",
+  "app": "leave_by",
+  "out": "2026-12-03/leaveby-chained-flight.png",
+  "cta": "Google Play and App Store",
+  "kicker": "Back to back",
+  "headline": "Leave time worked out from your last stop.",
+  "sub": "Flight after a dentist visit? Leave By measures the trip from the dentist, not from where you are now.",
+  "shot": "source-screenshots/leave-by/dark-04-chained-flight-detail.png",
+  "phone_y": 500
+ },
+ {
+  "style": "bold_block",
+  "app": "honest_km",
+  "out": "2026-12-03/honestkm-month-export.png",
+  "cta": "On Google Play",
+  "headline": "Share the month as a PDF or Excel.",
+  "sub": "Pick the vehicle and the period. Business and personal km are split for you.",
+  "shot": "source-screenshots/honest-km/light-07-export.png",
+  "phone_h": 900,
+  "tilt": 5,
+  "phone_x": 590
+ },
+ {
+  "style": "big_number",
+  "app": "which_box",
+  "tone": "dark",
+  "out": "2026-12-03/kistly-changes-since-visit.png",
+  "cta": "Pre-register on Google Play",
+  "kicker": "You've arrived at Home Garage",
+  "number": "4",
+  "unit": "changes",
+  "headline": "since your last visit, listed when you arrive.",
+  "chips": [
+   "Moved",
+   "Taken out",
+   "Quantity changed",
+   "Item added"
+  ],
+  "sub": "Kistly shows what changed and what you flagged to collect."
+ }
+]
