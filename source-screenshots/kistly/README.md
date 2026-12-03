@@ -13,6 +13,7 @@ only. There is no status bar; add a device frame when you compose.
 | 05-qr-label | A site's QR label with Print / share |
 | 06-first-run-welcome | First run welcome with the sample box |
 | 07-first-run-box-label | First run: the new box's own QR label |
+| 08-arrival-changes | Arrival screen: "Changed since your last visit" and "Flagged to collect" |
 
 Each comes in `light-` and `dark-`. In-app dates are relative to the render day
 (for example "visited 03 Dec"), so crop or blur them if a post must not show a date.
