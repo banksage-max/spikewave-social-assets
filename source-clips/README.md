@@ -18,3 +18,9 @@ Recorded 3 Dec 2026 on a Samsung phone from a demo copy of Kistly built from mai
 plus the compact "Move items here" button fix). Dark theme, 1080x2340, no audio.
 
 - `kistly/kistly-10-clear-out.mp4` (14.9 s): Home Garage → Back wall shelving → + → Move items here, ticks the ladder, the camping tent and the generator (all "Now in: Workbench"), "Move 3 items here" at about 10 s, the shelf now lists them, then back to Home Garage with Workbench at 3 items and "Moved 3 items to Back wall shelving". The first second shows the demo address "12 Protea Road, Durbanville" (invented, also in the 15 Nov clips).
+
+## stopby
+
+Recorded 6 Dec 2026 on a Samsung phone from a demo copy of Stopby built from main (0c3c99f, the 1.0.4/1.0.5 app with made-up demo places). Dark theme, no audio.
+
+- `stopby/stopby-10-arrival-alert-3.mp4` (9.6 s, 1080x2224, one take): Stopby's Home with four demo reminders; at about 5 s a real arrival reminder pops up, "Stopby @ City Pharmacy · Collect prescription" (Samsung's compact pop-up style, with its own circle animation), and it is gone by about 8 s. The demo pharmacy was placed at the phone's position, so this is a genuine OS geofence arrival, not staged. No distances on screen. The status bar is cropped off (Samsung ignores the clean status bar demo mode), so the clip is 1080x2224, not 2340.
