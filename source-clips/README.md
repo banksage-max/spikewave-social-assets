@@ -10,6 +10,7 @@ Android 1.0.3 / iPhone 1.0.2). Dark theme, 1080x2340, no audio.
 
 - `honest-km/honestkm-10-rental-limit-miles.mp4` (15.5 s): Settings, Units switched to Miles at about 3 s, then Vehicles from about 6 s with the rental at "284 of 621 mi, 46%".
 - `honest-km/honestkm-11-export-month.mp4` (13.4 s): Dashboard totals and recent trips, then Export trips for the current month from about 4 s, holding on the Share PDF button; it stops before the phone's share sheet.
+- `honest-km/honestkm-12-auto-trip-2.mp4` (14.7 s, recorded 6 Dec 2026, one take): the phone's Calculator in front while a simulated drive finishes in the background, then Honest Km opens on Trips at about 5.5 s with the new 0.6 km trip at the top of Today, and the app's own "You've stopped" notification from about 6.5 to 10 s.
 
 ## kistly
 
