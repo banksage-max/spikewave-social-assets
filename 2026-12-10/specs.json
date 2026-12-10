@@ -1,0 +1,23 @@
+[
+ {
+  "style": "minimal_phone",
+  "app": "stopby",
+  "out": "2026-12-10/stopby-tag-not-time.png",
+  "cta": "On Google Play",
+  "island": true,
+  "shot": "source-screenshots/stopby/light-02-reminder.png",
+  "headline": "Pick a tag, not a time."
+ },
+ {
+  "style": "split_compare",
+  "app": "leave_by",
+  "out": "2026-12-10/leaveby-calendar-vs-leave-time.png",
+  "cta": "Google Play and App Store",
+  "a_label": "Your calendar says",
+  "a_value": "14:55",
+  "a_note": "Dentist appointment, starts 14:55.",
+  "b_label": "Leave By says",
+  "b_value": "14:07",
+  "b_note": "Leave at 14:07. Leave By counts down to it and alerts you when it's time to go."
+ }
+]

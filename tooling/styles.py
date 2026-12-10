@@ -327,7 +327,7 @@ def minimal_phone(s, app):
     d = ImageDraw.Draw(c)
     h = 930
     w = int(1080 * h / 2340)
-    phone(c, shot(s["shot"]), (W - w) // 2, 90, h, bezel_col=(28, 28, 32))
+    phone(c, shot(s["shot"]), (W - w) // 2, 90, h, bezel_col=(28, 28, 32), island=s.get("island", False))
     text_block(d, (72, 1100), s["headline"], font("semi", 52), INK, W - 144, align="center")
     d.text((W // 2, H - 72), f"{app['name']}  ·  {app['cta']}", font=font("regular", 28), fill=MUTED, anchor="mm")
     return c
