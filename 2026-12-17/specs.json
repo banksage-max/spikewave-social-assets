@@ -1,0 +1,55 @@
+[
+ {
+  "style": "big_number",
+  "app": "honest_km",
+  "out": "2026-12-17/honestkm-rental-km-left.png",
+  "cta": "Google Play and App Store",
+  "kicker": "Vehicles, in Honest Km",
+  "number": "457",
+  "number_size": 380,
+  "unit": "km",
+  "headline": "used of the rental's 1,000 km limit.",
+  "chips": [
+   "46% used",
+   "Rental",
+   "Company car"
+  ],
+  "sub": "Honest Km shows each vehicle's progress against its km limit."
+ },
+ {
+  "style": "ui_float",
+  "app": "which_box",
+  "out": "2026-12-17/kistly-qr-label.png",
+  "cta": "Pre-register on Google Play",
+  "kicker": "Kistly",
+  "headline": "Print a label for every place you keep things.",
+  "shot": "source-screenshots/kistly/light-05-qr-label.png",
+  "crop": [
+   0,
+   560,
+   1080,
+   1560
+  ]
+ },
+ {
+  "style": "three_steps",
+  "app": "leave_by",
+  "out": "2026-12-17/leaveby-three-steps.png",
+  "cta": "Google Play and App Store",
+  "headline": "Three steps to your leave time.",
+  "steps": [
+   [
+    "source-screenshots/leave-by/dark-03-quick-add.png",
+    "Add the appointment"
+   ],
+   [
+    "source-screenshots/leave-by/dark-02-event-detail-breakdown.png",
+    "See how the leave time is worked out"
+   ],
+   [
+    "source-screenshots/leave-by/dark-01-today-hero-chained.png",
+    "Watch it count down on Today"
+   ]
+  ]
+ }
+]
