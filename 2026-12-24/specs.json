@@ -1,0 +1,66 @@
+[
+ {
+  "style": "detail_callouts",
+  "app": "leave_by",
+  "out": "2026-12-24/leaveby-name-it-like-calendar.png",
+  "cta": "Google Play and App Store",
+  "headline": "Name it the way your calendar does.",
+  "shot": "source-screenshots/leave-by/app-store-ios/05-quick-add.png",
+  "crop": [
+   143,
+   690,
+   1180,
+   1590
+  ],
+  "callouts": [
+   [
+    650,
+    "Type the appointment name"
+   ],
+   [
+    800,
+    "Words like flight add time"
+   ]
+  ]
+ },
+ {
+  "style": "bold_block",
+  "app": "stopby",
+  "out": "2026-12-24/stopby-tag-places.png",
+  "cta": "On Google Play",
+  "headline": "Tag a place once.",
+  "sub": "Pharmacy, mall, bank. Every reminder with that tag knows where to nudge you.",
+  "shot": "source-screenshots/stopby/light-03-places.png",
+  "tilt": 3,
+  "phone_x": 565,
+  "phone_h": 1500
+ },
+ {
+  "style": "detail_callouts",
+  "app": "honest_km",
+  "out": "2026-12-24/honestkm-trip-receipts.png",
+  "cta": "Google Play and App Store",
+  "headline": "Fuel and toll, saved on the trip they belong to.",
+  "shot": "source-screenshots/honest-km/light-03-trip-receipts.png",
+  "crop": [
+   0,
+   2000,
+   1320,
+   2740
+  ],
+  "callouts": [
+   [
+    277,
+    "Fuel receipt"
+   ],
+   [
+    515,
+    "Toll receipt"
+   ],
+   [
+    674,
+    "Total for the trip"
+   ]
+  ]
+ }
+]
