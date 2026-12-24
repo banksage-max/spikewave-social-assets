@@ -10,7 +10,7 @@
    143,
    690,
    1180,
-   1590
+   1578
   ],
   "callouts": [
    [
@@ -41,24 +41,24 @@
   "out": "2026-12-24/honestkm-trip-receipts.png",
   "cta": "Google Play and App Store",
   "headline": "Fuel and toll, saved on the trip they belong to.",
-  "shot": "source-screenshots/honest-km/light-03-trip-receipts.png",
+  "shot": "source-screenshots/honest-km/light-03-trip-receipts-nodate.png",
   "crop": [
    0,
-   2000,
+   2040,
    1320,
-   2740
+   2800
   ],
   "callouts": [
    [
-    277,
+    265,
     "Fuel receipt"
    ],
    [
-    515,
+    472,
     "Toll receipt"
    ],
    [
-    674,
+    641,
     "Total for the trip"
    ]
   ]
