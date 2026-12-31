@@ -1,0 +1,39 @@
+[
+ {
+  "style": "minimal_phone",
+  "app": "which_box",
+  "out": "2026-12-31/kistly-where-is-it.png",
+  "cta": "By Spikewave",
+  "island": true,
+  "shot": "source-screenshots/kistly/light-02-items.png",
+  "headline": "Every item shows where it is."
+ },
+ {
+  "style": "big_number",
+  "app": "leave_by",
+  "out": "2026-12-31/leaveby-48-minutes.png",
+  "cta": "Google Play and App Store",
+  "tone": "dark",
+  "kicker": "Total lead time",
+  "number": "48",
+  "unit": "min",
+  "headline": "The appointment starts at 14:55. Leave By says leave at 14:07.",
+  "chips": [
+   "Travel 33 min",
+   "Buffer 10 min",
+   "Friction 5 min"
+  ],
+  "sub": "Each part is on the screen, so you can see how the time was worked out."
+ },
+ {
+  "style": "editorial_light",
+  "app": "stopby",
+  "out": "2026-12-31/stopby-reminders-home.png",
+  "cta": "Google Play and App Store",
+  "kicker": "Reminders by place",
+  "headline": "Reminded where it matters.",
+  "sub": "Stopby nudges you when you arrive at a tagged place.",
+  "shot": "source-screenshots/stopby/light-01-home.png",
+  "phone_y": 470
+ }
+]
